@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+  <brand><headerColor>#245B78</headerColor><logo>TenantNest</logo><logoVersion>1</logoVersion><shouldOverrideOrgTheme>true</shouldOverrideOrgTheme></brand>
+  <formFactors>Large</formFactors><formFactors>Small</formFactors>
+  <label>TenantNest</label><navType>Standard</navType>
+  <tabs>standard-home</tabs><tabs>Property__c</tabs><tabs>Tenant__c</tabs><tabs>Rental_Lease__c</tabs><tabs>Rent_Payment__c</tabs>
+  <uiType>Lightning</uiType><utilityBar></utilityBar>
+</CustomApplication>

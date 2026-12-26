@@ -1,0 +1,19 @@
+<template>
+  <lightning-card title="TenantNest – Rent Due" icon-name="standard:payment_gateway">
+    <div class="slds-p-around_medium">
+      <template if:true={payments.data}>
+        <template for:each={payments.data} for:item="payment">
+          <div key={payment.Id} class="slds-box slds-m-bottom_small">
+            <p><strong>{payment.Name}</strong></p>
+            <p>Amount: {payment.Amount__c}</p>
+            <p>Due date: {payment.Due_Date__c}</p>
+            <p>Status: {payment.Payment_Status__c}</p>
+          </div>
+        </template>
+      </template>
+      <template if:true={payments.error}>
+        <p>Unable to load rent payments. Check object and field access.</p>
+      </template>
+    </div>
+  </lightning-card>
+</template>

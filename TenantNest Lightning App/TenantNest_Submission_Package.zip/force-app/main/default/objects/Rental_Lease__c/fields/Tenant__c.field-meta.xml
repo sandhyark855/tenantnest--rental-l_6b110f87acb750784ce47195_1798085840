@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="UTF-8"?>\n<CustomField xmlns="http://soap.sforce.com/2006/04/metadata"><fields><fullName>Tenant__c</fullName><label>Tenant</label><referenceTo>Tenant__c</referenceTo><relationshipLabel>Tenants</relationshipLabel><relationshipName>Tenant</relationshipName><type>Lookup</type></fields></CustomField>
